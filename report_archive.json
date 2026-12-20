@@ -1768,5 +1768,15 @@
     "sent_at": "2026-12-19T01:15:54.019342+00:00",
     "item_count": 60,
     "confidentiality_level": "internal"
+  },
+  {
+    "report_id": "r20261220",
+    "report_date": "2026-12-20",
+    "report_title": "Daily Brief 20 Dec 2026",
+    "delivery_channel": "telegram",
+    "delivery_status": "failed",
+    "sent_at": "2026-12-20T01:15:47.745861+00:00",
+    "item_count": 60,
+    "confidentiality_level": "internal"
   }
 ]
