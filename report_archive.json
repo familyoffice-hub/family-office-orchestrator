@@ -1,15 +1,5 @@
 [
   {
-    "report_id": "r20260702",
-    "report_date": "2026-07-02",
-    "report_title": "Daily Brief 02 Jul 2026",
-    "delivery_channel": "telegram",
-    "delivery_status": "sent",
-    "sent_at": "2026-07-01T22:13:31.358723+00:00",
-    "item_count": 16,
-    "confidentiality_level": "internal"
-  },
-  {
     "report_id": "r20260703",
     "report_date": "2026-07-03",
     "report_title": "Daily Brief 03 Jul 2026",
@@ -1796,6 +1786,16 @@
     "delivery_channel": "telegram",
     "delivery_status": "failed",
     "sent_at": "2027-01-01T01:15:49.198641+00:00",
+    "item_count": 60,
+    "confidentiality_level": "internal"
+  },
+  {
+    "report_id": "r20270102",
+    "report_date": "2027-01-02",
+    "report_title": "Daily Brief 02 Jan 2027",
+    "delivery_channel": "telegram",
+    "delivery_status": "failed",
+    "sent_at": "2027-01-02T01:15:41.302918+00:00",
     "item_count": 60,
     "confidentiality_level": "internal"
   }
